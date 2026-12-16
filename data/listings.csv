@@ -1,0 +1,82 @@
+
+listing_id,address,status,price,snapshot_date
+L001,101 Maple Grove Lane,active,400000,2026-12-01
+L001,101 Maple Grove Lane,active,380000,2026-12-05
+L001,101 Maple Grove Lane,pending,360000,2026-12-10
+L001,101 Maple Grove Lane,sold,360000,2026-12-15
+L002,202 Silver Oak Drive,active,320000,2026-12-01
+L002,202 Silver Oak Drive,active,320000,2026-12-05
+L002,202 Silver Oak Drive,active,335000,2026-12-10
+L002,202 Silver Oak Drive,pending,335000,2026-12-15
+L003,303 Willow Creek Road,active,450000,2026-12-01
+L003,303 Willow Creek Road,active,450000,2026-12-05
+L003,303 Willow Creek Road,pending,450000,2026-12-10
+L003,303 Willow Creek Road,sold,450000,2026-12-15
+L004,404 Sunset Ridge Court,active,550000,2026-12-01
+L004,404 Sunset Ridge Court,active,525000,2026-12-05
+L004,404 Sunset Ridge Court,active,510000,2026-12-10
+L004,404 Sunset Ridge Court,active,495000,2026-12-15
+L005,505 Bluebird Meadow Way,active,275000,2026-12-01
+L005,505 Bluebird Meadow Way,active,285000,2026-12-05
+L005,505 Bluebird Meadow Way,active,295000,2026-12-10
+L005,505 Bluebird Meadow Way,pending,295000,2026-12-15
+L006,606 Pinecrest Avenue,active,620000,2026-12-01
+L006,606 Pinecrest Avenue,active,600000,2026-12-05
+L006,606 Pinecrest Avenue,pending,600000,2026-12-10
+L006,606 Pinecrest Avenue,sold,600000,2026-12-15
+L007,707 Cedar Blossom Lane,active,340000,2026-12-01
+L007,707 Cedar Blossom Lane,active,340000,2026-12-05
+L007,707 Cedar Blossom Lane,active,340000,2026-12-10
+L007,707 Cedar Blossom Lane,active,340000,2026-12-15
+L008,808 Golden Field Drive,active,480000,2026-12-01
+L008,808 Golden Field Drive,active,460000,2026-12-05
+L008,808 Golden Field Drive,active,480000,2026-12-10
+L008,808 Golden Field Drive,active,480000,2026-12-15
+L009,909 Forest Brook Court,active,720000,2026-12-01
+L009,909 Forest Brook Court,active,700000,2026-12-05
+L009,909 Forest Brook Court,active,680000,2026-12-10
+L009,909 Forest Brook Court,pending,680000,2026-12-15
+L010,110 Riverstone Terrace,active,290000,2026-12-01
+L010,110 Riverstone Terrace,active,290000,2026-12-05
+L010,110 Riverstone Terrace,active,290000,2026-12-10
+L010,110 Riverstone Terrace,withdrawn,290000,2026-12-15
+L011,211 Meadow Fern Road,active,365000,2026-12-01
+L011,211 Meadow Fern Road,active,355000,2026-12-05
+L011,211 Meadow Fern Road,active,345000,2026-12-10
+L011,211 Meadow Fern Road,pending,345000,2026-12-15
+L012,312 Amber Hill Lane,active,510000,2026-12-01
+L012,312 Amber Hill Lane,active,510000,2026-12-05
+L012,312 Amber Hill Lane,active,530000,2026-12-10
+L012,312 Amber Hill Lane,active,540000,2026-12-15
+L013,413 Magnolia Star Drive,active,850000,2026-12-01
+L013,413 Magnolia Star Drive,active,825000,2026-12-05
+L013,413 Magnolia Star Drive,active,800000,2026-12-10
+L013,413 Magnolia Star Drive,sold,800000,2026-12-15
+L014,514 Oak Haven Court,active,310000,2026-12-01
+L014,514 Oak Haven Court,active,310000,2026-12-05
+L014,514 Oak Haven Court,pending,310000,2026-12-10
+L014,514 Oak Haven Court,active,310000,2026-12-15
+L015,615 Birch Valley Way,active,435000,2026-12-01
+L015,615 Birch Valley Way,active,420000,2026-12-05
+L015,615 Birch Valley Way,active,420000,2026-12-10
+L015,615 Birch Valley Way,active,410000,2026-12-15
+L016,716 Rosewood Trail,active,195000,2026-12-01
+L016,716 Rosewood Trail,active,205000,2026-12-05
+L016,716 Rosewood Trail,pending,205000,2026-12-10
+L016,716 Rosewood Trail,sold,205000,2026-12-15
+L017,817 Autumn Lake Road,active,675000,2026-12-01
+L017,817 Autumn Lake Road,active,675000,2026-12-05
+L017,817 Autumn Lake Road,active,650000,2026-12-10
+L017,817 Autumn Lake Road,active,625000,2026-12-15
+L018,918 Highland Fern Court,active,390000,2026-12-01
+L018,918 Highland Fern Court,active,390000,2026-12-05
+L018,918 Highland Fern Court,active,390000,2026-12-10
+L018,918 Highland Fern Court,sold,390000,2026-12-15
+L019,119 Brookside Vista Lane,active,580000,2026-12-01
+L019,119 Brookside Vista Lane,active,560000,2026-12-05
+L019,119 Brookside Vista Lane,active,570000,2026-12-10
+L019,119 Brookside Vista Lane,pending,570000,2026-12-15
+L020,220 Crystal Meadow Drive,active,245000,2026-12-01
+L020,220 Crystal Meadow Drive,active,245000,2026-12-05
+L020,220 Crystal Meadow Drive,active,235000,2026-12-10
+L020,220 Crystal Meadow Drive,active,225000,2026-12-15
