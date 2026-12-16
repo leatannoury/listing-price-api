@@ -1,29 +1,31 @@
 //application configuration
 //define middleware, endpoints, and export app to use in other files
 
+
 import express from "express";
+import { loadListings } from "./utils/csvReader";
 
 const app = express();
 
-app.use(express.json()); //middleware
+app.use(express.json());
 
+// Load and validate the dataset when the application starts.
+const listings = loadListings();
 
-//first endpoint
-app.get("/", (_req, res) => { //get req to root /
+console.log(`Loaded ${listings.length} listing snapshots`);
+
+// Root endpoint
+app.get("/", (_req, res) => {
   res.status(200).json({
-    message: "Listing Price API is running"//send json to client
+    message: "Listing Price API is running"
   });
 });
 
-
-//health check endpoint
-//verify server is responding
+// Health-check endpoint
 app.get("/health", (_req, res) => {
   res.status(200).json({
     status: "ok"
   });
 });
 
-
-//export app to use in other files
 export default app;

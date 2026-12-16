@@ -1,4 +1,3 @@
-
 //union type
 //a value can be one of these
 export type ListingStatus =
