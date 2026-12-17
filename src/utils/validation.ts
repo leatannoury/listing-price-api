@@ -11,12 +11,14 @@ type ValidationResult =
   | { success: true; data: PriceChangesQuery }
   | { success: false; error: string };
 
+
 function parsePositiveInteger(
   value: unknown
 ): number | undefined {
   if (
     typeof value !== "string" ||
-    !/^\d+$/.test(value)
+    value.length === 0 ||
+    /[^0-9]/.test(value)
   ) {
     return undefined;
   }
@@ -29,6 +31,7 @@ function parsePositiveInteger(
 
   return number;
 }
+
 
 export function validatePriceChangesQuery(
   query: Record<string, unknown>
@@ -78,6 +81,11 @@ export function validatePriceChangesQuery(
 }
 
 
+
 export function isValidListingId(value: unknown): value is string {
-  return typeof value === "string" && /^L\d{3}$/.test(value);
+  return (
+    typeof value === "string" &&
+    value.length === 4 &&
+    /^L\d{3}$/.test(value)
+  );
 }
