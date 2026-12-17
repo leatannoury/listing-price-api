@@ -2,14 +2,18 @@
 //define middleware, endpoints, and export app to use in other files
 
 
+
 import express from "express";
+
 import { loadListings } from "./utils/csvReader";
+
+import { createListingRouter } from "./routes/listings";
 
 const app = express();
 
 app.use(express.json());
 
-// Load and validate the dataset when the application starts.
+// Load and validate the dataset at startup.
 const listings = loadListings();
 
 console.log(`Loaded ${listings.length} listing snapshots`);
@@ -27,5 +31,8 @@ app.get("/health", (_req, res) => {
     status: "ok"
   });
 });
+
+// Register listing routes.
+app.use(createListingRouter(listings));
 
 export default app;

@@ -23,3 +23,24 @@ export interface PriceChange {
   percentage_change: number;
   change_date: string;
 }
+
+
+
+export interface PaginationMetadata {
+  page: number;
+  pageSize: number;
+  totalItems: number;
+  totalPages: number;
+}
+
+export interface PaginatedResponse<T> {
+  data: T[];
+  pagination: PaginationMetadata;
+}
+
+
+export interface ListingHistoryResponse {
+  listing_id: string;
+  address: string;
+  history: ListingSnapshot[];
+}
