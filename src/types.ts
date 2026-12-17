@@ -13,3 +13,13 @@ export interface ListingSnapshot {
   price: number;
   snapshot_date: string; //date in YYYY-MM-DD format
 }
+
+
+export interface PriceChange {
+  listing_id: string;
+  address: string;
+  old_price: number;
+  new_price: number;
+  percentage_change: number;
+  change_date: string;
+}
