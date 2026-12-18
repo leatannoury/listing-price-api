@@ -1,3 +1,5 @@
+//define typescript data structures
+
 //union type
 //a value can be one of these
 export type ListingStatus =
@@ -6,6 +8,8 @@ export type ListingStatus =
   | "sold"
   | "withdrawn";
 
+
+  //define the structure of a listing snapshot
 export interface ListingSnapshot {
   listing_id: string; //IDs are text values such as "L001"
   address: string;
@@ -14,7 +18,8 @@ export interface ListingSnapshot {
   snapshot_date: string; //date in YYYY-MM-DD format
 }
 
-
+//define the structure of a price change object
+//it represents a comparison of 2 snapchots
 export interface PriceChange {
   listing_id: string;
   address: string;
@@ -25,7 +30,7 @@ export interface PriceChange {
 }
 
 
-
+//info about a paginated result
 export interface PaginationMetadata {
   page: number;
   pageSize: number;
@@ -33,14 +38,15 @@ export interface PaginationMetadata {
   totalPages: number;
 }
 
+//allows response to contain different kind of data with pagination
 export interface PaginatedResponse<T> {
   data: T[];
   pagination: PaginationMetadata;
 }
 
-
+//define the structure of a listing history response
 export interface ListingHistoryResponse {
   listing_id: string;
   address: string;
-  history: ListingSnapshot[];
+  history: ListingSnapshot[];//array of snapshots
 }

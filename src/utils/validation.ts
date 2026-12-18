@@ -1,6 +1,8 @@
+//validate query parameters 
 
 import { isValidDate } from "./dateUtils";
 
+//structure of a validtated query
 export interface PriceChangesQuery {
   since: string;
   page: number;
@@ -18,21 +20,22 @@ function parsePositiveInteger(
   if (
     typeof value !== "string" ||
     value.length === 0 ||
-    /[^0-9]/.test(value)
+    /[^0-9]/.test(value) //check that input is string, not empty.
   ) {
     return undefined;
   }
 
-  const number = Number(value);
+  const number = Number(value); //convert string to number
 
   if (!Number.isSafeInteger(number) || number < 1) {
     return undefined;
-  }
+  } //check that number is a safe integer and greater than 0
 
   return number;
 }
 
 
+// Validate the query parameters for the price changes endpoint.
 export function validatePriceChangesQuery(
   query: Record<string, unknown>
 ): ValidationResult {
@@ -81,7 +84,8 @@ export function validatePriceChangesQuery(
 }
 
 
-
+// Validate that a listing ID is in the correct format.
+//starts with L and contains 3 digits
 export function isValidListingId(value: unknown): value is string {
   return (
     typeof value === "string" &&

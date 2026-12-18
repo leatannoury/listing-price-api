@@ -1,3 +1,8 @@
+//verifies the price-change calculations. 
+//Arrange: Prepare old price 400000 and new price 380000
+// Act: Call calculatePercentageChange()
+// Assert: Expect the returned value to equal -5
+//Percentage calculations, multiple price changes, unchanged prices, date filtering and sorting.
 
 import { describe, it, expect } from "vitest";
 

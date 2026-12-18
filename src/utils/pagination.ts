@@ -1,3 +1,5 @@
+//split results into pages
+
 import type { PaginatedResponse } from "../types";
 
 export function paginate<T>(

@@ -1,4 +1,4 @@
-//application startup
+//starts the app
 //import app , define port, start listening, log to console when server is running
 
 import app from "./app";

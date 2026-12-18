@@ -1,3 +1,4 @@
+// Selecting the correct page of results and calculating pagination metadata.
 
 import { describe, it, expect } from "vitest";
 
